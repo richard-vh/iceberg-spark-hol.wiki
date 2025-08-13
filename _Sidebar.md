@@ -1,4 +1,4 @@
-  * [Home](https://github.com/richard-vh/iceberg-spark-hol/wiki/Welcome)
+  * [Home](https://github.com/richard-vh/iceberg-spark-hol/wiki/Home)
   * [Section 1: Spark and Iceberg on Cloudera Data Engineering Data Hubs](https://github.com/richard-vh/iceberg-spark-hol/blob/main/step-by-step-guides/Section%201%3A%20Spark%20on%20Cloudera%20Data%20Engineering%20Data%20Hubs.md#section-1-spark-and-iceberg-on-cloudera-data-engineering-data-hubs)
     * [Lab 1. Creating Iceberg Tables](https://github.com/richard-vh/iceberg-spark-hol/blob/main/step-by-step-guides/Section%201%3A%20Spark%20on%20Cloudera%20Data%20Engineering%20Data%20Hubs.md#lab-1-creating-iceberg-tables)
     * [Lab 2. Iceberg data Manipulation](https://github.com/richard-vh/iceberg-spark-hol/blob/main/step-by-step-guides/Section%201%3A%20Spark%20on%20Cloudera%20Data%20Engineering%20Data%20Hubs.md#lab-2-iceberg-data-manipulation)
